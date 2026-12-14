@@ -73,7 +73,7 @@ Avant d'installer le projet, il faut disposer de :
 ### A. Récupérer le projet
 
 ```bash
-git clone https://github.com/VOTRE-USERNAME/smartstage.git
+git clone https://github.com/maryum587/smartstage.git   
 cd smartstage
 ```
 
