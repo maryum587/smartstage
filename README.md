@@ -174,6 +174,11 @@ Les migrations Prisma sont conservées dans :
 
 Elles permettent de créer la structure de la base de données.
 
+### Base de données MySQL (phpMyAdmin)
+
+![Table stages dans phpMyAdmin](docs/screenshots/phpmyadmin.png)
+
+
 ## 8. Captures de l'application
 
 ### Liste des offres
